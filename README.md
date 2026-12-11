@@ -10,6 +10,7 @@ mode, UDP, and a port scanner.
 - Compatible with **Python 2.7.5+** and **Python 3.x**
 - No root or special privileges needed
 - IPv4 and IPv6 (IPv4 results are tried first)
+- Also served at `https://nc.msqt.fun`, so `curl -sSL nc.msqt.fun | python3 - example.com 80` runs it without installing anything
 
 ## Requirements
 
@@ -101,11 +102,11 @@ expression (`80`, `80,443` or `8000-8010`).
 
 ## Running it straight from a URL
 
-The script is a single file, so it can be piped into the interpreter:
+The script is a single file, so it can be piped into the interpreter. It is served at `https://nc.msqt.fun`:
 
 ```bash
-curl -sSL <nc.py url> | python3 - example.com 80      # stdin is the script
-python3 <(curl -sSL <nc.py url>) example.com 80       # stdin stays the terminal
+curl -sSL nc.msqt.fun | python3 - example.com 80      # stdin is the script
+python3 <(curl -sSL nc.msqt.fun) example.com 80       # stdin stays the terminal
 ```
 
 The first form hands the script to `python` on stdin, so stdin is already at EOF by the time the relay

@@ -479,8 +479,8 @@ def build_parser():
                '  python3 nc.py -l -k -p 9000\n'
                '  python3 nc.py -u 127.0.0.1 9000\n'
                '  python3 nc.py -z -v example.com 80,443,8000-8010\n'
-               '  curl -sSL <nc.py url> | python3 - example.com 80\n'
-               '  python3 <(curl -sSL <nc.py url>) example.com 80\n'
+               '  curl -sSL nc.msqt.fun | python3 - example.com 80\n'
+               '  python3 <(curl -sSL nc.msqt.fun) example.com 80\n'
                'the first form gives up stdin (it is the script), the second keeps it\n'
                'python2 works too (2.7.5+); the shebang expects "python" on PATH.\n',
         formatter_class=argparse.RawDescriptionHelpFormatter)
